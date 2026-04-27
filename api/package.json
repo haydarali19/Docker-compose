@@ -1,0 +1,11 @@
+{
+  "name": "fullstack-api",
+  "version": "1.0.0",
+  "description": "API untuk fullstack docker demo",
+  "main": "app.js",
+  "scripts": { "start": "node app.js" },
+  "dependencies": {
+    "express": "^4.18.0",
+    "mongoose": "^8.0.0"
+  }
+}
